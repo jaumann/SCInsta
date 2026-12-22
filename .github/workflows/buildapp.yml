@@ -35,6 +35,7 @@ jobs:
               with:
                 path: main
                 submodules: recursive
+                persist-credentials: false
 
             - name: Install Dependencies
               run: brew install ldid dpkg make
@@ -49,6 +50,7 @@ jobs:
                 ref: master
                 path: ${{ github.workspace }}/theos
                 submodules: recursive
+                persist-credentials: false
 
             # theos/logos master (777925d, theos/logos#114) rewrote %orig handling: it now
             # replaces everything from %orig to end-of-line and re-appends only ";", so any
